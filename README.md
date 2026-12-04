@@ -32,7 +32,7 @@ Página de contato de uma faculdade fictícia, desenvolvida com **HTML, CSS e Ja
 ```
 .
 ├── index.html        # Página do formulário de contato
-├── thank-you.html    # Página exibida após o envio
+├── obrigado.html     # Página exibida após o envio
 ├── css/
 │   └── styles.css    # Todos os estilos
 └── js/
